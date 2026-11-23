@@ -1,6 +1,6 @@
 # Hydrocarbon Accounting 360 — public demo
 
-A static, no-login build of the **Hydrocarbon Accounting 360** app (Oil, Gas & Energy use case 11 in the
+A static, no-login build of the **Hydrocarbon Accounting 360** app (Oil, Gas & Energy use case 30 in the
 `mfg-use-cases` source repository), for GitHub Pages:
 
 **https://sfc-gh-dfreriks.github.io/mfg-hydrocarbon-accounting-public/** (live once this repository is published)
@@ -44,5 +44,5 @@ VITE_STATIC=1 BASE_PATH=/mfg-hydrocarbon-accounting-public/ npx vite build   # o
 ## Full deployment
 
 Live queries, source switching and free-text Ask Cortex need the full deployment from the `mfg-use-cases` source repository
-(`use_cases/11_hydrocarbon_accounting`, see its README): `tools/build_local.sh` builds the data, dbt project, semantic view and
+(`use_cases/30_hydrocarbon_accounting`, see its README): `tools/build_local.sh` builds the data, dbt project, semantic view and
 agent in Snowflake, and `npm run dev` in `app/` starts the app.

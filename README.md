@@ -1,6 +1,6 @@
-# Hydrocarbon Accounting 360 — public demo
+# Hydrocarbon Accounting — public demo
 
-A static, no-login build of the **Hydrocarbon Accounting 360** app (Oil, Gas & Energy use case 30 in the
+A static, no-login build of the **Hydrocarbon Accounting** app (Oil, Gas & Energy use case 30 in the
 `mfg-use-cases` source repository), for GitHub Pages:
 
 **https://sfc-gh-dfreriks.github.io/mfg-hydrocarbon-accounting-public/** (live once this repository is published)
